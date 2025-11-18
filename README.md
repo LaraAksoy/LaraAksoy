@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi! I am an iOS Developer focusing on building modern, fast and user-centric mobile applications using Swift and SwiftUI.
 
-<!--
-**LaraAksoy/LaraAksoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I previously worked 3–4 years in the .NET ecosystem, contributing to enterprise-level projects and gaining strong experience in software architecture, clean code principles, API integrations and MVVM pattern.
 
-Here are some ideas to get you started:
+For the past 2 years, I have been fully dedicated to iOS development, with hands-on experience in UIKit, SwiftUI, Combine, MVVM, Dependency Injection, Firebase, and multilingual (including RTL) mobile app development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I’m developing projects in areas such as:
+
+Travel and social-content mobile apps
+
+Multi-language and scalable mobile structures
+
+Modern iOS architectures
+
+I enjoy learning new technologies, focusing on clean architecture, and creating high-quality user experiences.
